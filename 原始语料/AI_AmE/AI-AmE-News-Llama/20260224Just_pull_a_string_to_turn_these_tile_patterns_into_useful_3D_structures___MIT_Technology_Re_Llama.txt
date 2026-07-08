@@ -1,0 +1,16 @@
+Just pull a string to turn these tile patterns into useful 3D structures
+Inspired by the Japanese art of kirigami, an MIT team has designed a technique that could transform flat panels into medical devices, habitats, and other objects without the use of tools.
+
+The system is based on tessellations—repeating patterns of shapes that fit together like interlocking tiles. The researchers used computer simulations to design various tessellations with different properties, such as flexibility and rigidity.
+
+To test their concept, the team created a series of flat panels made up of interlocking hexagons or triangles. They then attached strings to each panel and pulled them in different directions to manipulate the structure. By adjusting the tension on the strings, they could change the shape of the panel from flat to curved, or even fold it into 3D shapes.
+
+The researchers believe that this technique has potential applications in a range of fields, including medicine, architecture, and aerospace engineering. For example, they suggest that the system could be used to create medical devices such as stents or implants, or to design habitats for space exploration.
+
+One key advantage of the system is its simplicity: unlike traditional manufacturing techniques, it does not require the use of tools or machinery. This makes it an attractive option for remote or resource-poor areas where access to advanced equipment may be limited.
+
+The team also notes that the technique could potentially be used to create self-healing materials by incorporating strands of yarn or fibers into the panel structure. When stretched, these fibers would break and then re-form when relaxed, allowing the material to recover from damage.
+
+In addition to its potential applications, the research has also shed light on the properties of tessellations and their behavior under stress. The team's findings have implications for fields such as materials science and engineering, where understanding the behavior of complex structures is crucial.
+
+The researchers are now working to scale up the technique and explore its practical applications. They believe that it could potentially be used in a wide range of contexts, from disaster relief to sustainable infrastructure development.

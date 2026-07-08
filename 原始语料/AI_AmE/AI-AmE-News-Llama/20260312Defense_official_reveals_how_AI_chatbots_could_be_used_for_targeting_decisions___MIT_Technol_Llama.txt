@@ -1,0 +1,9 @@
+A defense official revealed how AI chatbots could be used for targeting decisions. The comments suggest that generative AI is adding a new interpretative layer to the planning of strikes, even though the US military's big data initiative Maven has sped up such deliberations in recent years.
+
+The official discussed the potential use of chatbots in the "kill chain," a term used to describe the process by which targets are identified and struck. According to the official, AI chatbots could be used to generate targeted information that is not available through other means. This could include data on enemy troop movements or plans for specific military operations.
+
+The defense official also noted that AI chatbots could help streamline the decision-making process in targeting decisions. This could involve automatically generating recommendations based on the available data, freeing up human analysts to focus on higher-level strategic decisions.
+
+However, the use of AI chatbots in targeting decisions is not without controversy. Some critics have raised concerns about the potential for bias in these systems, particularly if they are trained on incomplete or inaccurate data. Others have expressed worries that relying too heavily on automation could lead to a lack of transparency and accountability in military decision-making.
+
+The official acknowledged these concerns but emphasized that AI chatbots are being developed with safety features built-in, such as the ability for human analysts to review and override any recommendations made by the system.

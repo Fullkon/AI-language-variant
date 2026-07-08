@@ -1,0 +1,11 @@
+A new class of AI-designed proteins has been shown to detect cancer biomarkers in a sample, which could lead to more accurate and accessible diagnostic tests. The proteins were designed using artificial intelligence algorithms that allowed researchers to fine-tune their sensitivity and specificity for detecting specific biomarkers.
+
+The protein sensors are attached to nanoparticles, which can be used to coat surfaces or inject into the body. When exposed to a sample containing cancer biomarkers, the protein sensors bind to them, triggering a signal that can be detected by a device.
+
+Researchers at Harvard University and MIT tested the proteins in various samples, including blood serum from patients with breast cancer and ovarian cancer. They found that the AI-designed proteins were able to detect biomarkers associated with both types of cancer.
+
+The potential applications for these protein sensors are vast. They could be used in clinics to diagnose cancer quickly and accurately, or even at home using a simple device. This would allow for earlier detection and treatment of cancer, which is often more effective when caught early.
+
+One of the main advantages of this technology is its ability to detect biomarkers in very small amounts, making it potentially more accurate than existing diagnostic tests. Additionally, the protein sensors are designed to be highly specific, reducing the risk of false positives.
+
+The researchers are now working on refining their designs and testing them in larger-scale studies. They hope that one day these AI-designed proteins will become a standard tool for cancer diagnosis, helping to save lives by detecting cancer at an early stage.

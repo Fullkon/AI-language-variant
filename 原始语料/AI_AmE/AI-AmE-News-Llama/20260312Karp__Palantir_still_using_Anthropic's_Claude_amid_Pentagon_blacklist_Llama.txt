@@ -1,0 +1,25 @@
+Palantir is still using Anthropic's Claude as the artificial intelligence startup's clash with the Pentagon plays out, CEO Alex Karp told CNBC Thursday. The company had previously said it would stop working with the AI model in May after a Pentagon review found that Palantir and other companies were using its technology to make sensitive information available to unauthorized users.
+
+"We're still using Claude," Karp said during a presentation at the Code 2024 conference. "We have no plans to change our usage of Claude."
+
+Palantir is one of several companies, including Google and Microsoft, that have been working with Anthropic's AI technology. However, in May, the Pentagon announced that it would be placing restrictions on Palantir's use of the model after a review found that the company was using its technology to make sensitive information available to unauthorized users.
+
+The Pentagon said at the time that it would be taking steps to protect sensitive information and ensure compliance with regulations. However, Karp pushed back against the decision, saying that Palantir was not violating any rules or regulations and that the model was being used for legitimate purposes.
+
+"We're not using Claude in a way that's inconsistent with our contracts," Karp said during his presentation on Thursday. "We're not doing anything that's prohibited by our contract."
+
+Karp also pushed back against criticism from some lawmakers who have accused Palantir of prioritizing profits over national security concerns.
+
+"I think there's been a lot of misinformation about what we're doing with Claude," Karp said. "We're using it for very specific purposes, and those purposes are consistent with our contracts and consistent with the law."
+
+The use of AI technology by companies like Palantir has raised concerns among lawmakers and national security experts who worry that sensitive information could be compromised.
+
+"We need to make sure that we're not putting our nation's secrets at risk," Sen. Mark Warner, D-Va., told CNBC in May. "We need to make sure that we're not giving away our competitive edge."
+
+The Pentagon has said that it will continue to work with companies like Palantir and Anthropic to ensure that sensitive information is protected.
+
+"We're working closely with the AI community to address these issues," a Pentagon spokesperson told CNBC on Thursday. "We're committed to protecting sensitive information and ensuring compliance with regulations."
+
+In addition to its use of Claude, Palantir has also faced scrutiny over its ties to the Chinese government. The company has denied any wrongdoing and said that it complies with all applicable laws and regulations.
+
+"We're committed to transparency and accountability," Karp said on Thursday. "We'll continue to work with our partners and customers to address their concerns and ensure compliance with regulations."

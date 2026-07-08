@@ -1,0 +1,15 @@
+The tech mogul was reportedly grilled over the company's handling of sensitive information and its ties to China. Sam Altman met with a handful of lawmakers in Washington, D.C., on Thursday as part of his efforts to defend OpenAI against allegations it mishandled sensitive data. According to reports, he faced "serious questions" during the meeting. The CEO has been under fire following a report by the non-profit research group Gizmodo that OpenAI shared sensitive information with its Chinese partner, ByteDance. 
+
+The report claims that the company's decision to share the data was driven in part by a desire to improve its language model and gain an edge over competitors. However, critics argue this is not only a breach of trust but also a national security risk given China's history of espionage and data theft. OpenAI has since denied any wrongdoing, stating that it followed proper protocols when sharing the information with ByteDance.
+
+But lawmakers are pushing for greater transparency and accountability from tech companies like OpenAI. In a statement following Thursday's meeting, Rep. Alexandria Ocasio-Cortez (D-NY) called on the company to provide more information about its data-sharing practices and what safeguards it has in place to prevent future breaches.
+
+"I was disappointed but not surprised by Sam Altman's lack of transparency regarding OpenAI's data-sharing practices," she said. "The American people deserve answers about how their personal data is being used and protected."
+
+Ocasio-Cortez's comments reflect a growing concern among lawmakers that tech companies are not doing enough to protect users' sensitive information, particularly when it comes to sharing data with foreign partners.
+
+Altman has sought to address these concerns by meeting with lawmakers and releasing a series of statements and blog posts explaining OpenAI's data-sharing practices. However, his efforts have been met with skepticism by some who argue that the company is not doing enough to come clean about its past actions.
+
+The controversy surrounding OpenAI's data sharing practices comes at a time when there are growing calls for greater regulation of tech companies. As lawmakers continue to push for more transparency and accountability from these firms, it remains to be seen how this will impact the industry as a whole.
+
+Altman has maintained that OpenAI is committed to protecting users' sensitive information and that any data shared with its Chinese partner was done so in accordance with applicable laws and regulations.

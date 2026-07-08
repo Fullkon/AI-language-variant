@@ -1,0 +1,9 @@
+AI might not be coming for lawyers’ jobs anytime soon
+
+Generative AI might have aced the bar exam, but an LLM still can’t think like a lawyer.
+
+The idea that AI is poised to automate away entire categories of human work has captured many people's imaginations. But if you're a lawyer, you might want to hold off on worrying about your job security just yet.
+
+Last week, a company called LawTools reported that its large language model (LLM) had passed the California bar exam with flying colors – or at least as well as any human student could be expected to do. This was no small feat: the LLM managed to score 94% on the multistate performance test and 97% on the essay portion of the exam.
+
+But while this might suggest that AI is getting close to doing away with lawyers altogether, experts say it's more a case of 'AI augmenting human abilities' rather than replacing them.

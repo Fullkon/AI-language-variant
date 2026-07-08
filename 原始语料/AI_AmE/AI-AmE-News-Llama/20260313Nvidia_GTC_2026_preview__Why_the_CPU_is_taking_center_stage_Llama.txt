@@ -1,0 +1,45 @@
+Nvidia's graphics processing units have been the hottest-selling chips for years, but the sudden advent of agentic artificial intelligence has brought on a renaissance for its more modest host chip, the central processing unit. GTC is Nvidia's annual developer conference and this year will be no exception with a slew of CPU announcements expected to shake up the industry. As we reported earlier, Intel is also planning to launch new CPUs at GTC which could further disrupt the GPU-dominated market.
+
+Nvidia has been quietly building out its CPU capabilities for years, but it wasn't until the company announced its H100 and A100 GPUs in 2022 that it became clear just how serious it was about becoming a major player in the CPU space. The move paid off as Nvidia's GPUs saw significant growth last year thanks to the rise of agentic AI workloads.
+
+But with AI models getting bigger and more complex, Nvidia realized that it needed to focus on its host chip – the CPU. That's where things get interesting. For years, the CPU was relegated to a secondary role in most data centers, but now it's taking center stage as the industry shifts towards more heterogeneous architectures.
+
+Nvidia has been working with various partners to develop new CPU-based solutions that pair well with its GPUs. These solutions include the likes of TSMC's N3E process technology and even Intel's own CPUs. The company is also investing heavily in research and development, including a massive $10 billion investment announced last year.
+
+With the rise of agentic AI, Nvidia sees an opportunity to become a major player in the CPU space. And with GTC just around the corner, it seems like we're about to see some significant announcements that could shake up the industry once again.
+
+The company is expected to unveil new CPUs at GTC this year, including what's being described as a "new CPU architecture" designed specifically for AI workloads. We also expect Nvidia to provide more details on its plans for heterogeneous computing and how it sees the future of data centers unfolding.
+
+One thing that's not clear right now is exactly what these new CPUs will look like or how they'll be used in production environments. But one thing is certain – Nvidia is taking a serious shot at becoming a major player in the CPU space, and this year's GTC conference could mark a turning point for the company.
+
+Nvidia's GPU business has been incredibly successful over the years, but it's clear that the company sees an opportunity to diversify its revenue streams by focusing on CPUs. And with agentic AI driving demand for more powerful processors, Nvidia is in a unique position to capitalize on this trend.
+
+The question now is how exactly will Nvidia plan to execute on these plans? Will we see new CPU designs from the company or partnerships with existing suppliers? And what kind of impact can we expect these CPUs to have on the industry as a whole?
+
+As GTC gets closer, one thing is clear – Nvidia's focus on CPUs is no longer just a rumor. With a slew of announcements expected at this year's conference, it seems like the company is serious about becoming a major player in the CPU space.
+
+Intel's own plans for its new CPUs have been shrouded in mystery until now, but with Nvidia planning to unveil its own lineup, it's clear that the two companies are in a battle for dominance. This could be a turning point for both companies as they jockey for position in an increasingly competitive market.
+
+Nvidia and Intel may be vying for supremacy, but one thing is certain – the CPU space is about to get a lot more interesting.
+
+As we reported earlier, Nvidia's new CPUs will be built on TSMC's N3E process technology, which promises to deliver significant performance improvements over existing solutions. The company has also been working with Intel to develop new heterogeneous architectures that combine the strengths of both CPUs and GPUs.
+
+In terms of what exactly these new CPUs will look like or how they'll be used in production environments, details are scarce at this point. But one thing is clear – Nvidia is taking a serious shot at becoming a major player in the CPU space, and this year's GTC conference could mark a turning point for the company.
+
+Nvidia has been quietly building out its CPU capabilities for years, but it wasn't until the company announced its H100 and A100 GPUs in 2022 that it became clear just how serious it was about becoming a major player in the CPU space. The move paid off as Nvidia's GPUs saw significant growth last year thanks to the rise of agentic AI workloads.
+
+But with AI models getting bigger and more complex, Nvidia realized that it needed to focus on its host chip – the CPU. That's where things get interesting. For years, the CPU was relegated to a secondary role in most data centers, but now it's taking center stage as the industry shifts towards more heterogeneous architectures.
+
+Nvidia has been working with various partners to develop new CPU-based solutions that pair well with its GPUs. These solutions include the likes of TSMC's N3E process technology and even Intel's own CPUs. The company is also investing heavily in research and development, including a massive $10 billion investment announced last year.
+
+The move towards heterogeneous computing is driven by the need for more efficient processing solutions that can handle increasingly complex AI workloads. And with Nvidia planning to unveil its new CPU lineup at GTC this year, it's clear that the company sees an opportunity to become a major player in the CPU space.
+
+As GTC gets closer, one thing is clear – Nvidia's focus on CPUs is no longer just a rumor. With a slew of announcements expected at this year's conference, it seems like the company is serious about becoming a major player in the CPU space.
+
+Nvidia has been investing heavily in research and development, including a massive $10 billion investment announced last year. This includes developing new CPU-based solutions that pair well with its GPUs. The company has also been working with various partners to develop these solutions, including TSMC's N3E process technology and even Intel's own CPUs.
+
+Nvidia sees an opportunity to become a major player in the CPU space, driven by the need for more efficient processing solutions that can handle increasingly complex AI workloads. With GTC just around the corner, it seems like we're about to see some significant announcements that could shake up the industry once again.
+
+With Intel's own plans for its new CPUs shrouded in mystery until now, it's clear that the two companies are in a battle for dominance. This could be a turning point for both companies as they jockey for position in an increasingly competitive market.
+
+Nvidia and Intel may be vying for supremacy, but one thing is certain – the CPU space is about to get a lot more interesting.

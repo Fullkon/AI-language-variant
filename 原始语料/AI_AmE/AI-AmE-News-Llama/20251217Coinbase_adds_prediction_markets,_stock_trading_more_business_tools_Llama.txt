@@ -1,0 +1,19 @@
+Coinbase is making its biggest push yet to reposition itself as a mainstream trading and financial platform, moving beyond crypto and into the broader retail investing stack as competitors show there's real money in always-on engagement products. 
+
+The company announced Thursday that it's adding prediction markets and stock trading to its suite of business tools, building on previous moves like the acquisition of the portfolio tracker app, Portfolio.
+
+"Today we're announcing a major expansion of our product platform," said Adam White, head of Coinbase Prime, speaking with CNBC via phone. "We've got three new products that are going to be available today and two more that will launch in the coming weeks."
+
+The new features include prediction markets through the introduction of its own branded platform, called Signal, which was previously a separate entity but has now been fully absorbed into Coinbase's ecosystem.
+
+Signal lets users bet on real-world events with crypto assets. For example, they can wager on how many home runs Babe Ruth will hit this season or if Elon Musk will ever be president. It's an interesting way to engage with sports and politics through crypto, according to White.
+
+"We're looking at it as a platform that allows people to express their opinions in a unique way," he said. "It's not just about winning or losing money, but also about creating this sense of engagement and community around events."
+
+The company is also launching a stock trading feature on its platform, allowing users to buy and sell US-listed stocks with no commission fees for the first year.
+
+"We're making it super easy for our customers to trade stocks," said White. "They can use their Coinbase account to get started right away."
+
+Additionally, Coinbase announced that it's acquired Yield, a portfolio management company, which will be integrated into its existing suite of business tools including Portfolio and Prime.
+
+Yield's product allows users to create and manage a diversified investment portfolio with just a few clicks, automatically rebalancing their holdings to minimize risk.

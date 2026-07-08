@@ -1,0 +1,20 @@
+Microsoft has a new plan to prove what's real and what's AI online
+A new proposal calls on social media and AI companies to adopt strict verification, but the company hasn't committed to following its own recommendations.
+
+The tech giant is launching an initiative called "Digital Trust" that aims to establish a set of standards for verifying online content. The plan would require platforms like Facebook and Twitter to clearly label AI-generated content, such as deepfakes, and ensure that users understand when they're interacting with a machine.
+
+Microsoft's proposal also calls on companies to provide more transparency about their use of AI in moderating user content. This could involve disclosing which types of AI are being used and how they're being applied.
+
+The company says it wants to promote "digital literacy" by helping users understand the difference between real and fake online content. But some experts worry that this approach could be too narrow, and that more needs to be done to address the root causes of misinformation online.
+
+Microsoft's Digital Trust initiative is part of a broader effort to combat deepfakes and other forms of manipulated media. The company has already developed several tools to detect deepfakes, including one called Video Authenticator that uses AI to analyze video and audio content for signs of manipulation.
+
+But experts say that more needs to be done to address the spread of misinformation online, particularly when it comes to social media. "There are a lot of different ways in which AI can be used to manipulate people," says Dr. Kate Starbird, an expert on digital literacy at the University of Washington. "If we don't have a clear way of labeling and verifying content, it's going to be really hard for people to make sense of what they're seeing online."
+
+Microsoft's proposal has been met with some skepticism from experts who worry that it may not go far enough in addressing the root causes of misinformation online. "This is just a Band-Aid solution," says Dr. Michael Zimmer, an expert on AI and society at Marquette University. "We need to be thinking about how we can design systems that don't perpetuate these problems in the first place."
+
+The company's Digital Trust initiative is still in its early stages, but it has already gained some traction among other tech companies. Facebook, for example, has announced plans to develop a similar tool for labeling and verifying AI-generated content.
+
+But Microsoft hasn't committed to following its own recommendations, at least not yet. The company says that it will continue to work on developing more robust tools for detecting deepfakes and other forms of manipulated media, but it hasn't said whether it will adopt the strict verification standards outlined in its Digital Trust proposal.
+
+The lack of clarity around Microsoft's commitment has sparked concerns among experts who worry that the company may be using the initiative as a way to distract from its own role in perpetuating misinformation online. "This is just another example of how tech companies are trying to spin their own failures," says Dr. Kate Starbird. "We need to hold them accountable for their actions, not just give them a free pass to do whatever they want."

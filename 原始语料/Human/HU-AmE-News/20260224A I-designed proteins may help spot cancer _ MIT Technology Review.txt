@@ -1,0 +1,22 @@
+Title: A I-designed proteins may help spot cancer | MIT Technology Review
+Content: A I-designed proteins may help spot cancer
+Nanoparticles coated with the molecular sensors could be used in at-home diagnostics.
+Researchers at MIT and Microsoft have used artificial intelligence to create molecular sensors that could detect early signs of cancer via a urine test.
+The researchers developed an AI model to design short proteins that are targeted by enzymes called proteases, which are overactive in cancer cells. Nanoparticles coated with these proteins, called peptides, can give off a signal if they encounter cancer-linked proteases once introduced into circulation: The proteases will snip off the peptides, which then form reporter molecules that are excreted in urine.
+Sangeeta Bhatia, SM ’93, PhD ’97, a senior author of a paper on the work with her former student Ava Amini ’16, a principal researcher at Microsoft Research, led the MIT team that came up with the idea of such particles over a decade ago. But earlier efforts used trial and error to identify peptides that would be cleaved by specific proteases, and the results could be ambiguous. With AI, peptides can be designed to meet specific criteria.
+“If we know that a particular protease is really key to a certain cancer, and we can optimize the sensor to be highly sensitive and specific to that protease, then that gives us a great diagnostic signal,” Amini says.
+Bhatia’s lab is now working with ARPA-H on an at-home kit that could potentially detect 30 types of early cancer. Peptides designed using the model could also be incorporated into cancer therapeutics.
+Keep Reading
+Most Popular
+A “QuitGPT” campaign is urging people to cancel their ChatGPT subscriptions
+Backlash against ICE is fueling a broader movement against AI companies’ ties to President Trump.
+Moltbook was peak AI theater
+The viral social network for bots reveals more about our own current mania for AI as it does about the future of agents.
+Yann LeCun’s new venture is a contrarian bet against large language models
+In an exclusive interview, the AI pioneer shares his plans for his new Paris-based company, AMI Labs.
+Meet the Vitalists: the hardcore longevity enthusiasts who believe death is “wrong”
+They argue we need a revolution—and more and more influential scientists, funders, and politicians are taking them seriously.
+Stay connected
+Get the latest updates from
+MIT Technology Review
+Discover special offers, top stories, upcoming events, and more.

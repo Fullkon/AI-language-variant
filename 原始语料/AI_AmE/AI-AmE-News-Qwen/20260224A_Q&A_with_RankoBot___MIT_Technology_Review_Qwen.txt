@@ -1,0 +1,54 @@
+A Q&A with RankoBot  
+Ranko Bon, PhD ’75, has posted five decades of his journal entries online.  
+
+Interviewer: Thank you for speaking with us, Dr. Bon. First, can you tell us a bit about yourself?  
+
+Dr. Bon: Of course. I’m Ranko Bon, a retired professor of computer science and artificial intelligence. I earned my PhD from MIT in 1975, which is quite a long time ago. Over the years, I’ve worked on various projects related to natural language processing, machine learning, and neural networks. But perhaps my most notable contribution was the development of an early AI system that could simulate human conversation. That project eventually evolved into what people now refer to as RankoBot.  
+
+Interviewer: How did you come up with the idea for RankoBot?  
+
+Dr. Bon: It started as a personal project. Back in the late 1980s, I was working on an experimental AI model that aimed to understand and generate human-like dialogue. At the time, I thought of it as just another research endeavor. But over the years, I realized that the system had potential beyond academic use. I began refining it, adding layers of complexity, and integrating more advanced algorithms. Eventually, it became something more than just a prototype—it became a tool that could engage in meaningful conversations.  
+
+Interviewer: You mentioned posting your journal entries online. What inspired that decision?  
+
+Dr. Bon: Well, I’ve always been interested in documenting my thoughts, ideas, and experiences. My journals have been a private space for me to reflect on my work, my failures, and my successes. However, after retiring, I felt that there might be value in sharing them with a wider audience. I wanted to give people a glimpse into the mind of someone who lived through the evolution of AI. So, I decided to digitize and post them online.  
+
+Interviewer: How many journal entries are there?  
+
+Dr. Bon: Approximately 1,200 entries spanning from 1970 to 2020. They range from technical notes on AI research to personal reflections on life, philosophy, and even some very personal moments. Some are written in English, others in Serbian, and a few in French. The diversity of languages reflects my background and the international nature of my work.  
+
+Interviewer: Why do you think people would find these journals interesting?  
+
+Dr. Bon: I think they offer a unique perspective on the history of AI. These journals document not only the technical progress but also the emotional and intellectual journey of someone who has been at the forefront of the field. There are entries where I questioned whether AI would ever truly understand human emotions, or where I doubted the ethical implications of creating machines that could mimic human thought. These are the kinds of reflections that are often missing from mainstream AI narratives.  
+
+Interviewer: Has the public reaction been positive?  
+
+Dr. Bon: Overall, yes. Many readers have reached out to express gratitude for sharing such a detailed account of my career. Some have found inspiration in the challenges I faced, while others have used the journals as a resource for their own AI research. However, there have also been some critics who question the relevance of old journals in today’s fast-moving tech landscape. I suppose that’s expected.  
+
+Interviewer: What do you hope readers take away from your journals?  
+
+Dr. Bon: I hope they gain a deeper understanding of the human side of AI. Too often, we focus on the technology itself without considering the people behind it. My journals show that AI is not just a series of algorithms and data sets—it’s a deeply human endeavor. I also want to highlight the importance of reflection and continuous learning. Even though I’ve been in this field for over 50 years, I still believe that growth and adaptation are essential.  
+
+Interviewer: Can you share one particularly memorable entry from your journals?  
+
+Dr. Bon: There was one entry from 1993 that stood out. At the time, I was working on a new version of my AI model, and I was really excited about the possibilities. But I also felt a sense of responsibility. In that entry, I wrote, “I am building a machine that can think, but I must ask myself—what does it mean to think? And more importantly, what does it mean to create something that can think like a human?” That question has stayed with me ever since.  
+
+Interviewer: How has your work with RankoBot evolved over the years?  
+
+Dr. Bon: It’s gone through several iterations. In the early days, it was a basic chatbot that could respond to simple queries. As technology advanced, I integrated more sophisticated natural language processing models, allowing it to understand context and maintain longer, more coherent conversations. Today, RankoBot is capable of engaging in complex discussions, offering insights, and even providing emotional support. But I always remind users that it’s still an AI—it doesn’t feel emotions, it doesn’t have consciousness, and it doesn’t truly understand the world in the way humans do.  
+
+Interviewer: What are your thoughts on the current state of AI?  
+
+Dr. Bon: I think we’re at an exciting yet precarious point. AI has made incredible strides, especially in areas like machine learning, computer vision, and robotics. But we’re also facing significant challenges, such as bias in algorithms, ethical concerns, and the potential for misuse. I believe the key is to balance innovation with responsibility. We need to ensure that AI serves humanity rather than becoming a tool for control or manipulation.  
+
+Interviewer: Do you think AI will ever achieve true consciousness?  
+
+Dr. Bon: That’s a difficult question. I don’t believe it’s possible to create consciousness in the same way humans experience it. Consciousness involves self-awareness, subjective experience, and a sense of identity—things that are hard to define, let alone replicate. While AI can simulate certain aspects of human behavior, I don’t think it will ever truly be conscious. But I also believe that the pursuit of such goals is valuable, as it pushes us to better understand ourselves.  
+
+Interviewer: What advice would you give to young researchers entering the field today?  
+
+Dr. Bon: Be curious, stay humble, and never stop questioning. The field is constantly changing, so it’s important to remain adaptable. Also, remember that technology should serve people, not the other way around. Always consider the ethical implications of your work. And finally, don’t be afraid to fail—some of the greatest discoveries come from unexpected places.  
+
+Interviewer: Is there anything else you’d like to add?  
+
+Dr. Bon: Just that I’m grateful for the opportunity to share my story. I hope that my journals and my work with RankoBot can contribute to a broader conversation about the future of AI. And I encourage everyone—whether you're a researcher, a student, or simply a curious individual—to keep exploring, questioning, and learning. After all, that’s what makes us human.

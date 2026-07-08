@@ -1,0 +1,41 @@
+This startup claims it can stop lightning and prevent catastrophic wildfires.
+But researchers aren't as confident as the company. 
+The idea is to use a network of sensors and cameras to detect the approaching storm, then deploy small drones that would fly into the path of the lightning bolt. The drones would release a charged net that would attract the electricity from the lightning bolt and safely channel it harmlessly to the ground.
+
+The technology behind this system involves what's called "atmospheric ionization," or making the air around the drone electrically conductive so that it can attract and dissipate electrical charges. This process is already used in some types of equipment, such as plasma TVs and certain medical treatments.
+
+The company behind this innovation, Nova Spire, claims to have successfully tested its system on several occasions, including a demonstration video that shows a drone flying into the path of a simulated lightning strike and then deploying a net that appears to safely absorb the electrical discharge. But experts say there's still a lot of uncertainty surrounding the technology.
+
+"I am extremely skeptical," says Steven Goodman, an atmospheric scientist at New Mexico State University. "It's very difficult to predict where and when lightning will strike, so you'd need a huge number of drones in place before an actual storm arrives." He adds that the idea of using drones to deploy charged nets is also unproven.
+
+Another issue with the technology is that it relies on sensors and cameras that can detect the approaching storm. But these systems are not foolproof, and there's always a chance that they could miss a storm or misread its intensity. And even if the system works perfectly in theory, Goodman says that the actual impact of deploying thousands of drones into the skies above wildfire-prone areas is still unclear.
+
+"It's one thing to have a nice idea," he says. "But it's another thing entirely to actually deploy this technology and see how well it works in real-world conditions."
+
+Nova Spire has not yet released any data on its success rates or effectiveness in preventing wildfires, but the company claims that it is working with several government agencies and private companies to bring the technology to scale.
+
+The idea of using drones to prevent catastrophic wildfires is not new. There have been numerous studies and proposals over the years suggesting that drone-based systems could be used for early detection and prevention, but so far none of these ideas have gained widespread traction.
+
+One reason may be that the costs of deploying and maintaining such a system would likely be prohibitively expensive, especially considering the relatively low frequency of catastrophic wildfires. Another issue is that there's still much to be learned about how drones interact with lightning storms and whether the technology can actually be scaled up to make a meaningful difference.
+
+The concept of using drones to prevent wildfires has been gaining traction in recent years, driven by growing concerns over climate change, droughts, and the increasing frequency and severity of wildfires. While Nova Spire's proposal is certainly innovative, it remains unclear whether it will ultimately prove effective or even feasible.
+
+Nova Spire says that its system can be used not only to prevent wildfires but also to mitigate their impact once they've started. The company claims that its drones could be deployed in areas where fires are already burning, carrying water or fire retardant to help extinguish the flames.
+
+The idea is to create a network of drones that can fly into the path of a wildfire and then release a payload of water or fire suppressant to help contain the blaze. The company says it has developed special algorithms to determine where and when to deploy the drones in order to maximize their impact.
+
+But Goodman says that this aspect of Nova Spire's technology is also unproven, and raises questions about the practicality of deploying drones into areas where fires are already burning.
+
+"Once a fire starts, it's usually too late for a drone to make a difference," he says. "The fires are moving so fast, you'd need an enormous number of drones to keep up with them."
+
+Despite these concerns, Nova Spire is undeterred and continues to push its technology forward. The company has secured significant funding from investors, including some prominent venture capital firms, and it's clear that they're convinced their system will ultimately prove effective.
+
+As for the company's claims about the effectiveness of its system in preventing catastrophic wildfires, Goodman says that there's simply too much uncertainty surrounding the technology to make any definitive judgments.
+
+"I think we need a lot more data before we can say whether this is going to work," he says. "And I'm not convinced it will."
+
+For now, Nova Spire remains one of several startups working on innovative solutions to the problem of preventing catastrophic wildfires. While its system may not be ready for prime time just yet, it's an interesting and ambitious idea that could potentially revolutionize our approach to wildfire prevention.
+
+In the meantime, researchers like Goodman will continue to study the technology and provide feedback to Nova Spire as they work to refine their system. And while there are certainly many challenges ahead, it's clear that this is a problem worth solving.
+
+"We all want to prevent catastrophic wildfires," says Goodman. "We just need to be careful not to get caught up in the hype."

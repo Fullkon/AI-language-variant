@@ -1,0 +1,23 @@
+Welcome back everyone, welcome back to GTC. I am Jensen Huang, CEO of Nvidia and your host for today's keynote. Today, we are going to talk about the most important thing that's happening in the world right now, which is AI. Now you might be thinking, what's so new about AI? We've been hearing about it for years. But let me tell you, the truth is, most people don't really understand what's going on with AI.
+
+We're living in a world where we have more data than ever before. We have more powerful computers than ever before. And yet, we still can't get the accuracy and efficiency that we need from our current systems. That's why we need to take AI to the next level. And today, I'm going to show you what that looks like.
+
+First, let me introduce our guest speaker, Andrew Ng. Andrew is a renowned expert in AI and has worked with many top companies around the world. He's here today to talk about his vision for the future of AI.
+
+Andrew: Thank you, Jensen. It's great to be here. I'd like to start by saying that we're on the cusp of a major breakthrough in AI. The current state of AI is like trying to drive a car with a map from 20 years ago. We have all this data and we think we can just plug it into a computer and get results, but it's not working.
+
+Jensen: That's right. And that's why we need to take AI to the next level. Now, I know some of you might be thinking, "But Jensen, what about the concerns about bias in AI?" Well, let me tell you, we've been working on this problem for years and we have a solution.
+
+We're introducing our new platform, which is designed specifically to address these issues. With this platform, you can build models that are not only accurate but also fair and transparent. And the best part? It's easy to use.
+
+Andrew: That's right. And it's not just about building better models. We need to think about how we're going to deploy them at scale. That's why we're introducing our new deployment platform, which will make it easier than ever to put your AI models into production.
+
+Jensen: Now, I know some of you might be thinking, "But Jensen, this all sounds great, but what about the cost?" Well, let me tell you, we've been working on this problem too. Our new platform is designed to be cost-effective and scalable, so you can get the results you need without breaking the bank.
+
+Andrew: And it's not just about cost. We also need to think about how we're going to train our next generation of AI engineers. That's why we're introducing our new education platform, which will provide the training and resources you need to succeed in this field.
+
+Jensen: Well, that concludes today's keynote. I hope you've enjoyed it. And if you have any questions or would like more information on what we've discussed today, please don't hesitate to reach out.
+
+Andrew: Thank you again for having me. It was a pleasure to be here.
+
+Jensen: And thank you all for watching.

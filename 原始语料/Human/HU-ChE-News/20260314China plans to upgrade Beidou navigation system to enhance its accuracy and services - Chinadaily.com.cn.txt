@@ -1,0 +1,17 @@
+Title: China plans to upgrade Beidou navigation system to enhance its accuracy and services - Chinadaily.com.cn
+Content: China plans to upgrade Beidou navigation system to enhance its accuracy and services
+China will soon begin upgrading its Beidou Navigation Satellite System to enhance the network's overall capabilities and service, according to the China Satellite Navigation Office.
+The office said in a news release on Friday that during the in-orbit upgrade operations, engineers and controllers will optimize the working status of some satellites and will also strengthen monitoring and maintenance of the network to make sure that users will not be affected by the move.
+The Beidou system currently has 50 satellites in orbit. Its spatial signal accuracy is better than two meters; the global positioning accuracy exceeds 10 meters; the velocity measurement accuracy is better than 20 centimeters per second; and timing errors are less than 20 nanoseconds.
+Through the precise point positioning service signal, Beidou can achieve horizontal positioning accuracy better than 0.3 meters and vertical positioning accuracy better than 0.6 meters, according to the office.
+Beidou is one of China's largest civilian satellite systems and also one of the four global navigation networks, alongside the United States' GPS, Russia's GLONASS, and the European Union's Galileo.
+Since 2000, 64 Beidou satellites, including four experimental ones, have been launched on 47 Long March 3 series rockets from the Xichang Satellite Launch Center in Sichuan province. The system was declared complete in July 2020 before providing full-scale global services.
+According to the most recent statistics from the Global Navigation Satellite System and Location-Based Services Association of China, the overall value of satellite-enabled navigation and positioning services in China reached about 576 billion yuan ($83 billion) by the end of 2024, a 7.39 percent year-on-year increase. The combined output of chips, equipment, software, data and infrastructure totaled 170 billion yuan that year.
+System planners have announced that research and development for the next generation of Beidou is underway.
+The new version will be "omnipresent, smarter and more integrated", and upon its completion in 2035, Beidou services will cover not only land and sea, but also the sky, outer space and deep oceans, according to planners.
+- China issues work plan to strengthen food safety in kindergartens and schools
+- China's cybersecurity agency issues warning on AI agent OpenClaw
+- PLA delivers two guided-missile destroyers to the East Sea Fleet
+- Racing through Jiading of Shanghai
+- Guangzhou Baiyun International Airport cements its position as a key global aviation hub
+- Shanghai enterprise gets world's first approval for implantable BMI medical device

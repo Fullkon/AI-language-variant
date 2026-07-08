@@ -1,0 +1,15 @@
+This is the most misunderstood graph in AI
+To some, METR's "time horizon plot" indicates that AI utopia—or apocalypse—is close at hand. 
+The graph has been shared widely on social media and other platforms, with many people interpreting it as a prediction of either a near-future AI singularity or the end of human civilization. But what does it really say?
+
+The METR model, developed by researchers from MIT and Google DeepMind, uses a technique called "meta-learning" to predict how well an artificial intelligence will perform on a given task. The time horizon plot is a visualization of the model's predictions for a range of different tasks.
+
+When you look at the graph, what you see is a series of peaks and troughs that represent the predicted performance of various AI models over time. At first glance, it might seem like the graph is showing a rapid increase in AI capabilities, followed by a sudden drop-off. But this isn't actually what's happening.
+
+In reality, the METR model is predicting the performance of different AI models on specific tasks, and the peaks and troughs represent the optimal time at which to deploy each model. The reason we see these patterns is because the model is trying to balance competing factors like computational resources, data availability, and task complexity.
+
+So what does this mean for our understanding of AI? Firstly, it's worth noting that the METR model is not predicting a near-future AI singularity or apocalypse. While the graph may show rapid increases in AI capabilities, these are largely driven by improvements in computing power and data availability.
+
+Secondly, the METR model highlights the importance of taking into account the complexities of real-world tasks when evaluating AI performance. By focusing on specific tasks rather than general intelligence, we can gain a more nuanced understanding of what is truly possible with current technology.
+
+Finally, the METR model shows that AI research is still in its early stages, and there's much to be learned from even simple models like this one. While it may not predict a utopian or apocalyptic future, it does offer a fascinating glimpse into the complexities of artificial intelligence.

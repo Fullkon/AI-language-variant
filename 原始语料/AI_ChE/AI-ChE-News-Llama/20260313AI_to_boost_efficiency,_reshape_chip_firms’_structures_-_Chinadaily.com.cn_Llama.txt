@@ -1,0 +1,15 @@
+The emergence of artificial intelligence is transforming the global semiconductor industry and reshaping the business structures of leading chipmakers, experts said. AI has become a crucial driving force in the development of high-performance chips, especially those used in servers and data centers. The demand for more powerful and efficient processors is on the rise as companies increasingly rely on cloud computing and big data analytics to support their digital transformation.
+
+The integration of AI into chip design has led to significant improvements in processing power and efficiency, said Liang Guancheng, vice-president and chief scientist at Huada Semiconductor Technology Co Ltd. The company, based in Shenzhen, Guangdong province, is one of the largest contract chipmakers in China. "AI allows us to optimize the design process, which can reduce production costs and increase the yield rate," he added.
+
+Leading US-based chipmaker Intel Corp has also seen the importance of AI in its business growth. The company announced earlier this month that it would invest $20 billion in two new factories in Ohio, the largest investment in its history. "Artificial intelligence is a key driver for our growth strategy," said Ann Kelleher, executive vice-president and chief manufacturing officer at Intel.
+
+Huawei Technologies Co Ltd has also been working on integrating AI into chip design. The company launched its Ascend series of processors last year, which were designed to accelerate AI computing tasks. Huawei said the processors have been widely adopted by domestic companies, including those in the cloud computing sector.
+
+China's semiconductor industry has made significant progress over the past few years and is increasingly competitive with global players. "The rise of China's chip industry is closely linked to the growth of its economy," said Xiang Liguo, a researcher at the Chinese Academy of Sciences. "China's economic growth rate has been slower in recent years, but it still remains one of the fastest-growing major economies globally."
+
+However, experts also warned that there are significant challenges ahead for China's chip industry. The country needs to improve its ability to design and develop high-end chips, rather than just manufacturing them. It also needs to enhance its research and development capabilities in emerging technologies such as AI and 5G.
+
+"China's government has been actively promoting the development of its chip industry through various policies," said Zhang Jingshan, a researcher at the Shanghai Academy of Social Sciences. "But it is still an uphill battle for domestic companies to compete with global players in terms of technology and cost."
+
+Industry insiders also pointed out that the growth of China's semiconductor industry may be hindered by external factors such as US-China trade tensions and rising protectionism.

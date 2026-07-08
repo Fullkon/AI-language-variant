@@ -1,0 +1,25 @@
+Title: Just pull a string to turn these tile patterns into useful 3D structures | MIT Technology Review
+Content: Just pull a string to turn these tile patterns into useful 3D structures
+Inspired by the Japanese art of kirigami, an MIT team has designed a technique that could transform flat panels into medical devices, habitats, and other objects without the use of tools.
+MIT researchers have developed a new method for designing 3D structures that can spring up from a flat sheet of interconnected tiles with a single pull of a string. The technique could be used to make foldable bike helmets and medical devices, emergency shelters and field hospitals for disaster zones, and much more.
+Mina Konaković Luković, head of the Algorithmic Design Group at the Computer Science and Artificial Intelligence Laboratory (CSAIL), and her colleagues were inspired by kirigami, the ancient Japanese art of paper cutting, to create an algorithm that converts a user-specified 3D structure into a flat shape made up of tiles connected by rotating hinges at the corners.
+The algorithm uses a two-step method to find the optimal path through the tile pattern for a string that can be tightened to actuate the structure. It computes the minimum number of points that the string must lift to create the desired shape and finds the shortest path that connects those lift points, while including all areas of the object’s boundary that must be connected to guide the structure into its 3D configuration. It does these calculations in such a way that the string path minimizes friction, enabling the structure to be smoothly actuated with just one pull.
+The actuation method is easily reversible to return the structure to its flat configuration. The patterns could be produced using 3D printing, CNC milling, molding, or other techniques.
+This method could enable complex 3D structures to be stored and transported more efficiently and with less cost. Applications could include transportable medical devices, foldable robots that can flatten to enter hard-to-reach spaces, or even modular space habitats deployed by robots on the surface of Mars.
+“The simplicity of the whole actuation mechanism is a real benefit of our approach,” says Akib Zaman, a graduate student in electrical engineering and computer science and lead author of a paper on the work. “The user just needs to provide their intended design, and then our method optimizes it in such a way that it holds the shape after just one pull on the string, so the structure can be deployed very easily. I hope people will be able to use this method to create a wide variety of different, deployable structures.”
+The researchers used their method to design several objects of different sizes, from personalized medical items including a splint and a posture corrector to an igloo-like portable structure. They also designed and fabricated a human-scale chair. The technique could be used to create items ranging in size from tiny objects actuated inside the body to architectural structures, like the frame of a building, that are deployed on-site using cranes.
+In the future, the researchers want to further explore designs at both ends of that range. In addition, they want to create a self-deploying mechanism, so the structures do not need to be actuated by a human or robot.
+Keep Reading
+Most Popular
+A “QuitGPT” campaign is urging people to cancel their ChatGPT subscriptions
+Backlash against ICE is fueling a broader movement against AI companies’ ties to President Trump.
+Moltbook was peak AI theater
+The viral social network for bots reveals more about our own current mania for AI as it does about the future of agents.
+Yann LeCun’s new venture is a contrarian bet against large language models
+In an exclusive interview, the AI pioneer shares his plans for his new Paris-based company, AMI Labs.
+Meet the Vitalists: the hardcore longevity enthusiasts who believe death is “wrong”
+They argue we need a revolution—and more and more influential scientists, funders, and politicians are taking them seriously.
+Stay connected
+Get the latest updates from
+MIT Technology Review
+Discover special offers, top stories, upcoming events, and more.

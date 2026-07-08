@@ -1,0 +1,27 @@
+MIT Technology Review spoke with Ranko Bon about the contents of his journals, which provide a unique window into the life and work of one of the pioneers of artificial intelligence.
+
+Q: What inspired you to share your journal entries online?
+
+A: I've been asked before to write an autobiography or memoir, but I felt that my journals would be a better way to tell my story. They're a more personal and intimate account of my life and work.
+
+Q: Can you describe the contents of your journals? What kind of topics do they cover?
+
+A: My journals start in the 1960s, when I was first getting interested in computer science and artificial intelligence. They cover my early work on machine learning, as well as my later research on cognitive architectures and robotics.
+
+Q: You've had a long and distinguished career, with many achievements to your name. What do you think has been the most significant contribution of your work?
+
+A: I'm proud of my work on the development of artificial intelligence, but I also feel that it's not just about the technical achievements. It's also about the people and the community that have been involved in this field over the years.
+
+Q: How do you think AI has changed since you first started working on it?
+
+A: One of the biggest changes is the availability of data and computing resources. When I was starting out, we had to rely on small datasets and simple computers. Today, we have access to vast amounts of data and powerful machines that can process them quickly.
+
+Q: You've also been involved in some high-profile debates about the ethics of AI. Can you talk a bit about your views on this topic?
+
+A: I think it's essential to consider the potential consequences of developing advanced AI systems. We need to be careful about how we use these technologies and make sure they align with human values.
+
+Q: What advice would you give to young researchers just starting out in this field?
+
+A: I would say that it's essential to stay curious and keep learning throughout your career. The field is constantly evolving, so you need to be adaptable and willing to take on new challenges.
+
+Q: Finally, do you have any regrets about sharing your journals online?

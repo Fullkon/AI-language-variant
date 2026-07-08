@@ -1,0 +1,29 @@
+Yann LeCun's new venture is a contrarian bet against large language models
+
+In an exclusive interview, the AI pioneer shares his plans for his new Paris-based company, AMI Labs.
+
+The AI field has never been more polarized. The dominant approach, exemplified by the likes of OpenAI and Google DeepMind, focuses on building ever-larger and more complex neural networks that can learn from vast amounts of data to perform an increasingly wide range of tasks. This trend has fueled both excitement about the potential of AI and concern about its risks.
+
+But Yann LeCun, a pioneer in the field who co-founded the Deep Learning subfield of ML and is now Chief AI Scientist at Meta, believes that this approach is misguided. In 2021, he left his position as Director of AI Research at Facebook (Meta) to start a new company called AMI Labs, based in Paris.
+
+LeCun's goal for AMI Labs is not to build the next massive language model or to engage in the current hype around ChatGPT-like models. Instead, he wants to explore alternative approaches to building intelligent systems that are more transparent, controllable, and explainable.
+
+"We're trying to do something different from what everyone else is doing," LeCun says in an exclusive interview with MIT Technology Review. "We want to develop AI systems that are not based on the large language model paradigm."
+
+LeCun's vision for AMI Labs involves developing new kinds of neural networks and algorithms that can be more easily understood, debugged, and improved by humans. He is also interested in exploring alternative forms of representation that don't rely on the numerical vectors used in most modern AI systems.
+
+One key area of focus at AMI Labs will be the development of what LeCun calls "differentiable programming," which allows for the creation of algorithms that can be optimized and learned from like neural networks, but with greater transparency and control. He believes this approach could help to reduce the risk of "adversarial attacks" on AI systems and improve their robustness in real-world settings.
+
+LeCun is also exploring new forms of representation learning that don't rely on numerical vectors, which he believes are limited by their lack of scalability and expressiveness. Instead, his team is working on developing more abstract representations, such as graphs or other mathematical structures, that could be used to capture complex patterns in data.
+
+AMI Labs will not only develop its own technology but also collaborate with existing companies and research institutions to accelerate the development of these new approaches. LeCun sees this collaboration as essential for overcoming the significant technical challenges involved in building more transparent and controllable AI systems.
+
+While AMI Labs may be a contrarian bet against the current dominant approach to AI, LeCun is confident that his vision will eventually prevail. "We're not trying to replace what everyone else is doing," he says. "We're just trying to offer an alternative."
+
+LeCun's departure from Meta and his decision to start AMI Labs have generated significant interest in the AI community, with many wondering whether he will be able to overcome the challenges associated with developing new approaches to building intelligent systems.
+
+However, LeCun is undaunted by these concerns. "The biggest challenge we face is not technical," he says. "It's social and cultural." He believes that the current emphasis on large language models has created a "bubble" in the AI field, where researchers are incentivized to work on projects that will attract attention and funding rather than those that have genuine potential for impact.
+
+LeCun hopes that AMI Labs can help to break this bubble by providing an alternative vision for the future of AI. With his team now assembled in Paris, he is confident that they will be able to make significant progress in developing new technologies that are more transparent and controllable.
+
+In an era where large language models dominate the headlines, LeCun's contrarian bet against them may seem like a long shot. But for this AI pioneer, it's not about winning or losing – it's about building something that could potentially change the world.

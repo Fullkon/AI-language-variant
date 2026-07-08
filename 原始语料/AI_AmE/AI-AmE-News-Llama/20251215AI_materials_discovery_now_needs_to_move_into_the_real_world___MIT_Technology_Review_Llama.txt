@@ -1,0 +1,22 @@
+AI materials discovery now needs to move into the real world
+Startups flush with cash are building AI-assisted laboratories to find materials far faster and more cheaply, but are still waiting for their ChatGPT moment.
+
+Materials scientists have long been plagued by a problem of supply and demand. The number of possible material combinations is virtually endless, yet only a tiny fraction can be tested in the lab before being discarded. To get around this challenge, companies like LanzaTech and Commonwealth Fusion Systems are building AI-assisted labs that use machine learning to predict which materials might have useful properties.
+
+These predictions are based on data from existing materials, but researchers also need physical samples of new compounds to test their theories. The problem is that creating these samples can be expensive and time-consuming. To solve this issue, a number of startups have sprung up in recent years offering AI-assisted synthesis tools. These tools use machine learning to predict the chemical reactions needed to create specific materials.
+
+The first company to offer such services was the UK-based startup Materials Cloud, which launched in 2020 with £2 million in funding from investors including the venture capital firm Cambridge Enterprise. Since then several other startups have followed suit, including the US-based companies Materials.ai and Cytora, as well as the German outfit Materia.
+
+These companies offer a range of services to materials scientists, from predicting the properties of new compounds to suggesting synthesis pathways. They also often provide access to high-performance computing resources that can handle complex simulations and machine learning tasks. For researchers who lack these capabilities in-house, this can be a game-changer.
+
+One of the most promising areas for AI-assisted materials discovery is in the field of sustainable energy. Companies like LanzaTech are working on developing new biofuels made from waste biomass, while Commonwealth Fusion Systems aims to create fusion power using superconducting magnets. These technologies have the potential to transform the way we generate energy, but only if they can be scaled up and produced cheaply.
+
+To get there, researchers need to be able to synthesize large quantities of new materials quickly and efficiently. This is where AI-assisted synthesis tools come in. For example, Materials Cloud has developed a tool that uses machine learning to predict the chemical reactions needed to create specific compounds. The company's founders claim that their tool can reduce the time it takes to synthesize new materials from months or even years to just days.
+
+While these startups are making rapid progress, they still face significant challenges. One of the biggest hurdles is getting physical samples of new materials into the lab for testing. To overcome this issue, some companies are building in-house labs where researchers can test their predictions and refine their synthesis pathways.
+
+Another challenge facing these companies is scaling up their operations to meet growing demand. As more researchers turn to AI-assisted synthesis tools, startups will need to be able to handle large volumes of data and provide high-performance computing resources on a larger scale. This requires significant investment in hardware and software infrastructure.
+
+Despite these challenges, the potential rewards are enormous. If companies like LanzaTech and Commonwealth Fusion Systems can develop new materials that can be scaled up and produced cheaply, they could transform industries from energy to electronics and beyond. To get there, however, AI-assisted synthesis tools will need to become more sophisticated, capable of predicting the properties of new compounds with greater accuracy and suggesting synthesis pathways that are faster and cheaper.
+
+For now, these startups are still waiting for their ChatGPT moment – a breakthrough that could propel them to mainstream success. But as they continue to develop and refine their AI-assisted labs, there's no doubt that we'll soon see major advancements in materials science and beyond.

@@ -1,0 +1,21 @@
+Title: A new way to rejuvenate the immune system | MIT Technology Review
+Content: A new way to rejuvenate the immune system
+Stimulating the liver to generate signals normally produced by the thymus can reverse age-related declines in T-cell populations.
+As people age, their immune function weakens. Owing to shrinkage of the thymus, where T cells normally mature and diversify, populations of these immune cells become smaller and can’t react to pathogens as quickly. But researchers at MIT and the Broad Institute have now found a way to overcome that decline by temporarily programming cells in the liver to improve T-cell function.
+To create a “factory” for the T-cell-stimulating signals that are normally produced by the thymus, the researchers identified three key factors that usually promote T cells’ maturation and encoded them into mRNA sequences that could be delivered by lipid nanoparticles. When injected into the bloodstream, these particles accumulate in the liver and the mRNA is taken up by the organ’s main cells, hepatocytes, which begin to manufacture the proteins encoded by the mRNA.
+Aged mice that received the treatment showed much larger and more diverse T-cell populations in response to vaccination, and they also responded better to cancer immunotherapy treatments.
+If this type of treatment is developed for human use, says Professor Feng Zhang, the senior author of a paper on the work, “hopefully we can help people stay free of disease for a longer span of their life.”
+Keep Reading
+Most Popular
+A “QuitGPT” campaign is urging people to cancel their ChatGPT subscriptions
+Backlash against ICE is fueling a broader movement against AI companies’ ties to President Trump.
+Moltbook was peak AI theater
+The viral social network for bots reveals more about our own current mania for AI as it does about the future of agents.
+Yann LeCun’s new venture is a contrarian bet against large language models
+In an exclusive interview, the AI pioneer shares his plans for his new Paris-based company, AMI Labs.
+Meet the Vitalists: the hardcore longevity enthusiasts who believe death is “wrong”
+They argue we need a revolution—and more and more influential scientists, funders, and politicians are taking them seriously.
+Stay connected
+Get the latest updates from
+MIT Technology Review
+Discover special offers, top stories, upcoming events, and more.

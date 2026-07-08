@@ -1,0 +1,7 @@
+Hackers made death threats against this security researcher. Big mistake.
+
+In recent years there's been a growing trend of "doxing" and harassment directed at cybersecurity researchers, particularly those who focus on discovering vulnerabilities in software used by the military or intelligence agencies. The idea is to silence them so they can't expose weaknesses that could potentially be exploited by nation-states.
+
+But in this case, some hackers made a big mistake. One such researcher, who wishes to remain anonymous, told me that he's been getting death threats and harassment for months now. He's a security researcher at a well-known firm specializing in finding vulnerabilities in software used by the military. His research has uncovered several high-profile bugs, including one last year in a widely used cryptographic library.
+
+The attacks against him have included attempts to intimidate him with death threats via social media and email as well as some pretty sophisticated phishing campaigns to get access to his company's internal network and steal sensitive information about his work.
