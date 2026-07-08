@@ -1,21 +1,8 @@
 # AI-Language-Variant
 
-## 人工智能语言变体：概念界定、特征分析与实证研究
+## AI 生成语言与人类自然语言对比分析 — 实验数据与工具
 
-本研究围绕论文《人工智能语言变体：概念界定、特征分析与实证研究》展开，通过多维度量化分析验证大语言模型生成语言（AL）是否构成一类独立的语言变体，并探究语域、地域、模型类型等因素对 AL 语言特征的影响。
-
----
-
-## 研究摘要
-
-> 大语言模型生成的语言（AL）在生成主体、演化动力等方面与人类自然语言（NL）有本质区别。本文将 AL 作为一类语言变体，通过与 NL 的多维度对比界定其内涵，并构建涵盖两类语域、两种地域英语的 NL 语料库，利用 Llama3.1 与 Qwen3-max 生成对应 AL 文本，NL 与 AL 两类文本合计 1290 篇，提取 53 个语言特征，采用差异检验、相关性分析与文本距离测量等方法进行量化对比。
->
-> 结果显示：
-> - AL 与 NL 高度相关（平均 r = 0.855），但非完全趋同
-> - AL 内部距离均值 0.793，NL 为 0.781，二者基本一致
-> - 不同大模型生成的 AL 文本特征空间距离极小，具有显著的跨模型稳定性
-> - AL 与 NL 的全量距离为 0.730，差异特征数 35 个（占 66%）
-> - 语域是导致内部差异的主要因素，跨语域/同语域距离比达 2.05 倍
+本仓库提供一套用于大语言模型生成语言（AL）与人类自然语言（NL）对比分析的完整实验数据、工具和结果。研究采用多因素实验设计（来源 × 语域 × 地域/模型），涵盖 1290 篇文本、53 个语言特征，支持差异检验、相关性分析、距离测量、PCA 降维与层次聚类等统计方法。
 
 ---
 
@@ -74,7 +61,7 @@ experiment/
 | 语域（Genre） | 新闻（News）、小说（Novels） |
 | 地域/模型 | AmE（美国英语）、ChE（中国英语）；Llama3.1、Qwen3-max |
 
-**总计 9 组语言变体，1290 篇文本。**
+**总计 9 组，1290 篇文本。**
 
 | 组别 | 来源 | 语域 | 地域 | 模型 | 篇数 |
 |------|------|------|------|------|------|
@@ -101,27 +88,38 @@ experiment/
 
 ---
 
-## 关键实验结果
+## 实验工具说明
 
-| 指标 | 数值 | 含义 |
-|------|------|------|
-| AL-NL 平均相关系数 | **r = 0.855** | 高度相关但非完全趋同 |
-| AL-NL 全量距离 | **0.730** | 中等相似水平 |
-| AL 差异特征数 | **35/53 (66.0%)** | 存在可区分边界 |
-| 跨语域/同语域距离比 | **2.05 倍** | 语域是最强影响因素 |
-| 跨模型 AL 相关 | **r = 0.952** | 极强跨模型稳定性 |
-| 跨模型 AL 距离 | **0.452** | 模型影响微弱 |
-| AL 内部距离 | **0.793** | 与 NL 内部 (0.781) 高度一致 |
+| 脚本 | 功能 |
+|------|------|
+| `01原始语料获取.py` | 基于 Streamlit + DashScope API 的语料采集工具，支持新闻网页内容抓取 |
+| `02语言特征提取.py` | 基于 spaCy / NLTK / textstat 的语言特征提取流水线，输出 53 维特征向量 |
+| `03特征分组统计并相关计算.py` | 按分组变量计算特征均值及组间 Pearson 相关系数 |
+| `run_experiment.py` | **完整实验流水线**：Min-Max 归一化 → t 检验 → 相关矩阵 → 距离矩阵 → PCA → 层次聚类 → 全部结果汇总输出 |
 
-### 图表输出
+---
+
+## 实验结果输出
+
+| 输出文件 | 说明 |
+|------|------|
+| `normalized_features.csv` | Min-Max 归一化后的 1290×53 特征矩阵 |
+| `table4_correlation_matrix.csv` | 9×9 Pearson 相关系数矩阵 |
+| `table5_distance_matrix.csv` | 9×9 欧氏距离矩阵 |
+| `AL_vs_NL_feature_comparison.csv` | AL 与 NL 逐特征均值比较及显著性（p 值） |
+| `experiment_results.json` | 完整统计结果汇总（含关键统计量） |
+| `pca_group_means.png` | PCA 二维散点图（PC1: 67.6%, PC2: 13.3%） |
+| `dendrogram.png` | 层次聚类树状图 |
+
+### 图表
 
 ![PCA 散点图](实验结果/pca_group_means.png)
 
-*PCA 二维散点图（PC1: 67.6%, PC2: 13.3%）。蓝色 = AL，红色 = NL；圆形 = 新闻，三角形 = 小说。*
+*PCA 二维散点图。蓝色 = AL，红色 = NL；圆形 = 新闻，三角形 = 小说。*
 
 ![层次聚类](实验结果/dendrogram.png)
 
-*层次聚类树状图，展示 9 个语言变体组间的距离关系。*
+*层次聚类树状图，展示 9 组间的距离关系。*
 
 ---
 
@@ -134,12 +132,10 @@ experiment/
   获取.py     + prompt模板    提取.py         .py           散点/树状图
 ```
 
-### 详细步骤
-
-1. **语料采集**：使用 `01原始语料获取.py` 采集新闻和小说的原始文本
+1. **语料采集**：`01原始语料获取.py` 采集新闻和小说的原始文本
 2. **AI 文本生成**：基于 NL 文本的标题/首句/词数，使用 Llama3.1 和 Qwen3-max 生成对应 AL 文本（temperature = 0.7, Top-P = 0.9）
-3. **特征提取**：使用 `02语言特征提取.py`（spaCy, NLTK, textstat）提取 53 个语言特征
-4. **实验执行**：运行 `run_experiment.py`，执行归一化、t 检验、相关矩阵、距离矩阵、PCA 降维、层次聚类
+3. **特征提取**：`02语言特征提取.py`（spaCy, NLTK, textstat）提取 53 个语言特征
+4. **实验执行**：`run_experiment.py`，执行归一化、t 检验、相关矩阵、距离矩阵、PCA、聚类
 5. **结果输出**：所有统计结果和图表输出至 `实验结果/` 目录
 
 ---
@@ -149,10 +145,10 @@ experiment/
 ### 环境要求
 
 - Python 3.10+
-- 依赖库：`pandas`, `numpy`, `scipy`, `scikit-learn`, `matplotlib`, `seaborn`, `spacy`, `nltk`, `openpyxl`, `python-docx`
+- 依赖库：`pandas`, `numpy`, `scipy`, `scikit-learn`, `matplotlib`, `seaborn`, `spacy`, `nltk`, `openpyxl`
 
 ```bash
-pip install pandas numpy scipy scikit-learn matplotlib seaborn spacy nltk openpyxl python-docx
+pip install pandas numpy scipy scikit-learn matplotlib seaborn spacy nltk openpyxl
 python -m spacy download en_core_web_sm
 ```
 
@@ -166,19 +162,16 @@ python run_experiment.py
 ### 查看结果
 
 所有输出位于 `experiment/实验结果/` 目录：
-- `experiment_results.json` — 完整统计结果
-- `normalized_features.csv` — 归一化特征矩阵
-- `table4_correlation_matrix.csv` — 相关系数矩阵
-- `table5_distance_matrix.csv` — 距离矩阵
-- `AL_vs_NL_feature_comparison.csv` — AL vs NL 特征比较
-- `pca_group_means.png` — PCA 散点图
-- `dendrogram.png` — 层次聚类图
 
----
-
-## 引用
-
-> 人工智能语言变体：概念界定、特征分析与实证研究[J]. 《外语教学与研究》（投稿中）.
+| 文件 | 说明 |
+|------|------|
+| `experiment_results.json` | 完整统计结果 |
+| `normalized_features.csv` | 归一化特征矩阵 |
+| `table4_correlation_matrix.csv` | 相关系数矩阵 |
+| `table5_distance_matrix.csv` | 距离矩阵 |
+| `AL_vs_NL_feature_comparison.csv` | AL vs NL 特征比较 |
+| `pca_group_means.png` | PCA 散点图 |
+| `dendrogram.png` | 层次聚类图 |
 
 ---
 
